@@ -1,0 +1,10 @@
+langgraph
+langchain-openai
+langchain-core
+langchain
+pandas
+numpy
+streamlit
+python-dotenv
+openai
+pydantic
